@@ -407,6 +407,15 @@ button.action:focus,
 button.action:active {
     background: var(--link-focus-color);
 }
+.note-save button.status-button:enabled,
+.note-save button.comment-button:enabled {
+    color: var(--bg-color);
+}
+.note-save button.status-button:enabled:focus-visible,
+.note-save button.comment-button:enabled:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: -4px;
+}
 button.secondary-action {
     background: var(--bg-color-3);
     font-weight: bold;
@@ -868,6 +877,20 @@ summary.hide-toggle::-webkit-details-marker {
     overflow-y: auto;
     overflow-x: hidden;
     position: relative;
+}
+
+.ideditor.mode-select-note .sidebar-component > .body {
+    flex: 1;
+    min-height: 0;
+    height: auto;
+    scroll-padding-bottom: 1px;
+}
+
+.ideditor.mode-select-note .sidebar-component > .footer {
+    position: static;
+    flex-shrink: 0;
+    height: auto;
+    min-height: 2.5em;
 }
 
 .panewrap {

@@ -321,6 +321,11 @@ export function uiNoteEditor(context) {
         buttonSection = buttonSection
             .merge(buttonEnter);
 
+        buttonSection.selectAll('.status-button, .comment-button')
+            .on('focus.note-save', function() {
+                this.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+            });
+
         buttonSection.select('.cancel-button')   // select and propagate data
             .on('click.cancel', clickCancel);
 
